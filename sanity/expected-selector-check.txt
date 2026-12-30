@@ -1,0 +1,5 @@
+scheduling example: marked states, both alternating selectors, the singleton selector and 7 membership claims confirmed; all 16 one-label selectors lose and the one-bit selector wins
+two-round games: 600 compared with brute force (422 with an agreement, 178 without, 230 with installed strategies)
+three-agent one-round games: 200 compared with brute force (92 with an agreement)
+cyclic games: 150 solved and certified, with the same winner under both encodings of the branch condition (71 won by the selector, 93 with installed strategies, largest product 14712 vertices)
+monitors: on the generated trees, the automaton of Definition 33 and the two tests of Definition 24 agree on 1136 finite-state strategies (371 rejected)
